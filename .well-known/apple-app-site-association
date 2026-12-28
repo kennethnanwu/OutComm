@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3325839HF6.nanwu.OutComm"
+        ],
+        "components": [
+          {
+            "/": "/outcomm/join*",
+            "comment": "Matches OutComm group invite links"
+          }
+        ]
+      }
+    ]
+  }
+}
